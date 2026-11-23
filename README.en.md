@@ -12,7 +12,7 @@ You can play in **horizontal and vertical orientation**, without changing the NA
 
 ## Testing
 
-- **NAOMI 1:** the previous version was tested and working correctly by the author. This latest revision corrects lateral enemy movement at the start of the first LAST AREA and awaits another hardware test.
+- **NAOMI 1:** the game has been tested during development.
 - **NAOMI 2:** testing pending to confirm compatibility.
 
 ## Author

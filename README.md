@@ -12,7 +12,7 @@ Se puede jugar en **horizontal y vertical**, sin cambiar las opciones del menú 
 
 ## Pruebas
 
-- **NAOMI 1:** la versión anterior está probada y funcionando correctamente por el autor. Esta última revisión corrige el movimiento lateral de los soldados al principio de la primera LAST AREA y está pendiente de una nueva prueba en la máquina.
+- **NAOMI 1:** el juego se ha probado durante su desarrollo.
 - **NAOMI 2:** pendiente de prueba para confirmar la compatibilidad.
 
 ## Autor
