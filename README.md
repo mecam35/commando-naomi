@@ -6,13 +6,13 @@ Una recreación de Commando para Sega NAOMI, creada desde cero sin disponer del 
 
 ## Cómo jugar
 
-El archivo del juego es **Commando.bin**. Está pensado para cargarse en una Sega NAOMI 1 o NAOMI 2 equipada con **NetDIMM**, mediante el sistema de carga que utilices habitualmente.
+El archivo del juego es **CommandoFinal.bin** y se descarga desde [la última entrega](https://github.com/mecam35/commando-naomi/releases/latest). Está pensado para cargarse en una Sega NAOMI 1 o NAOMI 2 equipada con **NetDIMM**, mediante el sistema de carga que utilices habitualmente.
 
 Se puede jugar en **horizontal y vertical**, sin cambiar las opciones del menú de NAOMI.
 
 ## Pruebas
 
-- **NAOMI 1:** probado y funcionando correctamente por el autor.
+- **NAOMI 1:** la versión anterior está probada y funcionando correctamente por el autor. Esta última revisión corrige el movimiento lateral de los soldados al principio de la primera LAST AREA y está pendiente de una nueva prueba en la máquina.
 - **NAOMI 2:** pendiente de prueba para confirmar la compatibilidad.
 
 ## Autor

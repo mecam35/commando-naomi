@@ -6,13 +6,13 @@ A recreation of Commando for Sega NAOMI, built from scratch without access to th
 
 ## How to play
 
-The game file is **Commando.bin**. It is intended to load on a Sega NAOMI 1 or NAOMI 2 equipped with **NetDIMM**, using your usual loading setup.
+The game file is **CommandoFinal.bin**, available from [the latest release](https://github.com/mecam35/commando-naomi/releases/latest). It is intended to load on a Sega NAOMI 1 or NAOMI 2 equipped with **NetDIMM**, using your usual loading setup.
 
 You can play in **horizontal and vertical orientation**, without changing the NAOMI system menu settings.
 
 ## Testing
 
-- **NAOMI 1:** tested and working correctly by the author.
+- **NAOMI 1:** the previous version was tested and working correctly by the author. This latest revision corrects lateral enemy movement at the start of the first LAST AREA and awaits another hardware test.
 - **NAOMI 2:** testing pending to confirm compatibility.
 
 ## Author
