@@ -10,6 +10,8 @@ The game file is **CommandoFinal.bin**, available from [the latest release](http
 
 You can play in **horizontal and vertical orientation**, without changing the NAOMI system menu settings.
 
+**PiForceTools 2.0 (V2.0.0):** if the game appears under `UNKNOWN`, verify the [SHA-256 checksum](SHA256SUMS) of `CommandoFinal.bin`, then rename your copy to `n1-CommandoFinal.bin` so it appears under `NAOMI`.
+
 ## Testing
 
 - **NAOMI 1:** the game has been tested during development.
