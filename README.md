@@ -25,4 +25,4 @@ Es una recreación no oficial, sin afiliación, patrocinio ni aprobación de SEG
 
 Gracias a quienes lo prueban en sus máquinas y ayudan a mejorarlo con sus comentarios. El proyecto sigue en desarrollo, por lo que pueden quedar detalles por corregir.
 
-Por ahora, esta entrega se comparte de forma privada e incluye el juego compilado; no incluye el código fuente.
+Esta entrega incluye el juego compilado; no incluye el código fuente.
