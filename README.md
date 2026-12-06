@@ -10,6 +10,8 @@ El archivo del juego es **CommandoFinal.bin** y se descarga desde [la última en
 
 Se puede jugar en **horizontal y vertical**, sin cambiar las opciones del menú de NAOMI.
 
+**PiForceTools 2.0 (V2.0.0):** si el juego aparece en `UNKNOWN`, verifica el [SHA-256](SHA256SUMS) de `CommandoFinal.bin` y luego renombra tu copia a `n1-CommandoFinal.bin` para que aparezca en `NAOMI`.
+
 ## Pruebas
 
 - **NAOMI 1:** el juego se ha probado durante su desarrollo.
