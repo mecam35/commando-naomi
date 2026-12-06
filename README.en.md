@@ -25,4 +25,4 @@ This is an unofficial recreation, with no affiliation, sponsorship or endorsemen
 
 Thanks to everyone who tests it on their machines and helps improve it through feedback. The project is still in development, so some issues may remain.
 
-For now, this release is shared privately and contains the compiled game only; source code is not included.
+This release contains the compiled game only; source code is not included.
